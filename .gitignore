@@ -1,0 +1,3 @@
+mods/.gradle/
+mods/*/build/
+mods/run/

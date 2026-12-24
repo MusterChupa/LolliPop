@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lpsyfex",
+  "version": "${version}",
+  "name": "LPSyfex",
+  "description": "Ядро-мост LolliPop: связь клиента с лаунчером по ws://127.0.0.1:7733",
+  "authors": ["LolliPop"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.lollipop.syfex.SyfexClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
